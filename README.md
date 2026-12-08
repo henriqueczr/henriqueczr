@@ -1,5 +1,1 @@
-<p align="center">
-  <a href="https://www.linkedin.com/in/henrique-cezar/">
-    <img src="./assets/profile.svg" width="100%" alt="Henrique Cezar — construindo sistemas seguros. Desenvolvedor backend, segurança e IA. LinkedIn: linkedin.com/in/henrique-cezar · E-mail: hcgv1@hotmail.com"/>
-  </a>
-</p>
+<p align="center"><a href="#"><img src="./assets/profile.svg" width="100%" alt="Henrique Cezar — construindo sistemas seguros. Desenvolvedor backend, segurança e IA."/></a><br/><a href="https://www.linkedin.com/in/henrique-cezar/"><img src="./assets/link-linkedin.svg" width="33.33%" alt="LinkedIn"/></a><a href="mailto:hcgv1@hotmail.com"><img src="./assets/link-email.svg" width="33.33%" alt="E-mail"/></a><a href="https://github.com/henriqueczr"><img src="./assets/link-github.svg" width="33.33%" alt="GitHub"/></a></p>
